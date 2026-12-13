@@ -43,8 +43,8 @@ Options → Web Service Settings, turn **Require Authentication** on and **Allow
 off: the bot has no user list of its own, so the Web Service login is its only access check.
 
 ```bash
-git clone https://github.com/dcip3/DCIP3.TasksBot.git
-cd DCIP3.TasksBot
+git clone https://github.com/dcip3/deadline-bot.git
+cd deadline-bot
 cp .env.example .env
 ```
 
